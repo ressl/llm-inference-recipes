@@ -1,4 +1,9 @@
 # LLM inference recipes
+<!-- ressl-badges -->
+[![CI](https://github.com/ressl/llm-inference-recipes/actions/workflows/checks.yml/badge.svg)](https://github.com/ressl/llm-inference-recipes/actions/workflows/checks.yml)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3776AB)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 Reproducible inference configurations with measured tradeoffs: exact model and
 runtime revisions, GPU layouts, patches, launch commands and benchmark evidence.
