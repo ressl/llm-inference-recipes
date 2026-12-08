@@ -72,3 +72,11 @@ Original contributions are licensed under [AGPL-3.0-only](LICENSE).
 Copied upstream source fragments retain their original licenses, as detailed in
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Runtime dependencies and model
 weights have their own licenses. This is an independent community project.
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+
