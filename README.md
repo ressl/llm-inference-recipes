@@ -1,14 +1,20 @@
 # LLM inference recipes
-<!-- ressl-badges -->
 [![CI](https://github.com/ressl/llm-inference-recipes/actions/workflows/checks.yml/badge.svg)](https://github.com/ressl/llm-inference-recipes/actions/workflows/checks.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3776AB)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
-Reproducible inference configurations with measured tradeoffs: exact model and
-runtime revisions, GPU layouts, patches, launch commands and benchmark evidence.
-Recipes are organized by model and hardware so more models and serving backends
-can be added without changing the scope of the project.
+Use these recipes to reproduce a multi-GPU inference setup and understand
+which measurements depend on the hardware, runtime and cache settings.
+
+**First recipe:** DeepSeek V4.1 Flash on six RTX PRO 6000 Blackwell GPUs.
+With the FP4 cache, this system handled two independent one-million-token
+contexts or four 512K contexts. The [measurement log](recipes/deepseek-v4.1-flash/6x-rtx-pro-6000-blackwell/benchmarks/fp4-cache.md)
+describes the recall and overlapping-decode checks. Start there if you are
+comparing hardware, or open the [recipe](recipes/deepseek-v4.1-flash/6x-rtx-pro-6000-blackwell/README.md) for the pinned configuration.
+
+[Start here](#start-here) · [Benchmark method](docs/benchmarking.md) · [CPU-only checks](#local-checks) · [Contribute a recipe](CONTRIBUTING.md)
+
+[Agent guide](https://github.com/ressl/llm-inference-recipes/blob/main/AGENTS.md) · [Documentation index](https://ressl.github.io/llm-inference-recipes/llms.txt)
 
 ## Recipes
 
@@ -80,11 +86,10 @@ weights have their own licenses. This is an independent community project.
 
 ---
 
-<!-- ressl-footer -->
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
-
 **Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
 
-If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+## Support the project
 
+If this helped you, [star the repository](https://github.com/ressl/llm-inference-recipes) to help others find it.
+You can also support ongoing work through [GitHub Sponsors](https://github.com/sponsors/ressl)
+or [Buy Me a Coffee](https://buymeacoffee.com/ressl). Both are optional.

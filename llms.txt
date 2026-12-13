@@ -1,0 +1,15 @@
+# LLM Inference Recipes
+
+> Hardware-specific language model inference recipes with pinned software, reproducible checks and measured limits.
+
+## Documentation
+
+- [README](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/README.md): What the project does and how to get started.
+- [Agent guide](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/AGENTS.md): Repository layout, constraints and verification steps.
+- [Recipe](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/recipes/deepseek-v4.1-flash/6x-rtx-pro-6000-blackwell/README.md): Hardware and pinned runtime.
+- [FP4 results](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/recipes/deepseek-v4.1-flash/6x-rtx-pro-6000-blackwell/benchmarks/fp4-cache.md): Measured context capacity and limits.
+- [Method](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/docs/benchmarking.md): Benchmark design.
+- [Template](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/docs/recipe-template.md): How to contribute a new configuration.
+- [Accessibility](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/ACCESSIBILITY.md): Current limitations and how to report a barrier.
+- [Security policy](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/SECURITY.md): How to report a concern privately.
+- [Licence](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/LICENSE): Licence text for this project.
