@@ -15,3 +15,9 @@
 - [Accessibility](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/ACCESSIBILITY.md): Current limitations and how to report a barrier.
 - [Security policy](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/SECURITY.md): How to report a concern privately.
 - [Licence](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/LICENSE): Licence text for this project.
+## More documentation
+
+- [Changelog](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/CHANGELOG.md)
+- [CUDA graphs](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/docs/cuda-graphs.md)
+- [PCIe topology and P2P](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/docs/pcie-p2p.md)
+- [Measured results — 2026-09-12](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/recipes/deepseek-v4.1-flash/6x-rtx-pro-6000-blackwell/benchmarks/README.md)

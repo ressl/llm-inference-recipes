@@ -17,6 +17,12 @@ comparing hardware, or open the [recipe](recipes/deepseek-v4.1-flash/6x-rtx-pro-
 
 [Agent guide](https://github.com/ressl/llm-inference-recipes/blob/main/AGENTS.md) · [Documentation index](https://ressl.github.io/llm-inference-recipes/llms.txt)
 
+**Research** · [Changelog](CHANGELOG.md) · [Checks](https://github.com/ressl/llm-inference-recipes/actions/workflows/project.yml)
+
+## Compare two cache configurations
+
+Start with the [FP4 measurements](recipes/deepseek-v4.1-flash/6x-rtx-pro-6000-blackwell/benchmarks/fp4-cache.md). Compare capacity at the same per-worker memory budget, then check which concurrency and recall tests passed before choosing a configuration.
+
 ## Recipes
 
 | Model | Hardware | Backend | Measured result |
