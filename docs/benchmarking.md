@@ -1,5 +1,10 @@
 # Benchmarking
 
+The following protocols target the six-GPU vLLM setup. For other runtimes,
+see the [four-GPU Hyperflare measurements](../recipes/deepseek-v4.1-flash/4x-rtx-pro-6000-blackwell/README.md)
+for streaming and cache reuse, and the [Mammoth comparison](../recipes/mammoth-1/1x-rtx-pro-6000-blackwell/README.md)
+for latency per decision and agreement with a reference implementation.
+
 For the serial baseline, measure an otherwise idle, healthy server with one
 client and one request at a time. Fix the checkpoint, GPU order, power limits, runtime, context, kernels,
 allocator and prefill budget. Run baseline and candidate with the same protocol.

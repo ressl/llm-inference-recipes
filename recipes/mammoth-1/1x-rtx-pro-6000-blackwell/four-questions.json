@@ -1,0 +1,38 @@
+{
+  "model": "mammoth-1",
+  "state": "Last customer message: Meine Rechnung wurde doppelt abgebucht. Bitte sofort erstatten und per E-Mail bestätigen.",
+  "questions": {
+    "category": {
+      "type": "choice",
+      "instructions": "Which team should handle the issue?",
+      "criteria": {
+        "billing": "Payment and refund questions",
+        "delivery": "Parcel tracking and delivery questions"
+      }
+    },
+    "language": {
+      "type": "choice",
+      "instructions": "Which language is the last customer message written in?",
+      "criteria": {
+        "de": "German",
+        "en": "English"
+      }
+    },
+    "urgency": {
+      "type": "choice",
+      "instructions": "Is the last customer message explicitly requesting immediate action?",
+      "criteria": {
+        "now": "The customer explicitly asks for immediate action",
+        "later": "No immediate action requested"
+      }
+    },
+    "reply": {
+      "type": "choice",
+      "instructions": "How does the customer want us to contact them?",
+      "criteria": {
+        "email": "By email",
+        "phone": "By telephone"
+      }
+    }
+  }
+}

@@ -6,8 +6,10 @@
 
 - [README](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/README.md): What the project does and how to get started.
 - [Agent guide](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/AGENTS.md): Repository layout, constraints and verification steps.
-- [Recipe](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/recipes/deepseek-v4.1-flash/6x-rtx-pro-6000-blackwell/README.md): Hardware and pinned runtime.
+- [Six-GPU vLLM recipe](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/recipes/deepseek-v4.1-flash/6x-rtx-pro-6000-blackwell/README.md): Hardware and pinned runtime.
 - [FP4 results](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/recipes/deepseek-v4.1-flash/6x-rtx-pro-6000-blackwell/benchmarks/fp4-cache.md): Measured context capacity and limits.
+- [Four-GPU DeepSeek measurements](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/recipes/deepseek-v4.1-flash/4x-rtx-pro-6000-blackwell/README.md) — Hyperflare stream rates, prefix reuse, core exports and tool calls.
+- [Single-GPU Mammoth measurements](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/recipes/mammoth-1/1x-rtx-pro-6000-blackwell/README.md) — Grouped questions, single-pass latency and reference checks.
 - [Method](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/docs/benchmarking.md): Benchmark design.
 - [Template](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/docs/recipe-template.md): How to contribute a new configuration.
 - [Accessibility](https://raw.githubusercontent.com/ressl/llm-inference-recipes/main/ACCESSIBILITY.md): Current limitations and how to report a barrier.

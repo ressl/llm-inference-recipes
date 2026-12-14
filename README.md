@@ -3,8 +3,9 @@
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3776AB)
 
-Use these recipes to reproduce a multi-GPU inference setup and understand
-which measurements depend on the hardware, runtime and cache settings.
+Use the pinned recipe to reproduce a multi-GPU inference setup. The
+[measurement notes](#measurement-notes) cover prompt reuse, stream throughput
+and decision latency on additional hardware configurations.
 
 **First recipe:** DeepSeek V4.1 Flash on six RTX PRO 6000 Blackwell GPUs.
 With the FP4 cache, this system handled two independent one-million-token
@@ -44,6 +45,17 @@ suspected intermittent issues. A DSpark-specific root cause has **not** been
 established. Those speed measurements remain historical, not a long-term
 stability guarantee. The FP4 adapter rejects speculation; FP4 plus DSpark
 has not been qualified.
+
+## Measurement notes
+
+The December 12–13, 2026 experiments include per-run data and methods.
+They use different workloads and local runtime components. Compare each
+change with its own baseline.
+
+| Model and hardware | Question | Observed result |
+| --- | --- | --- |
+| [DeepSeek V4.1 Flash · 4 × RTX PRO 6000 Blackwell](recipes/deepseek-v4.1-flash/4x-rtx-pro-6000-blackwell/README.md) | What helped on Hyperflare? | An exact 128K prompt repeat cut median time to first content from 2,406 to 60 ms. The CUDA override showed no consistent gain. |
+| [Mammoth-1 · 1 × RTX PRO 6000 Blackwell](recipes/mammoth-1/1x-rtx-pro-6000-blackwell/README.md) | Should a client group questions? | Four short questions sharing a text took 182 ms together versus 684 ms separately on the original server. A guarded single pass later cut short single-choice latency from 178 to 94 ms. |
 
 ## Start here
 
